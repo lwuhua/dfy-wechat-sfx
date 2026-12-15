@@ -2,6 +2,11 @@
 
 一个 Android 小工具：在微信按住说话时，自动外放你选好的音效，把它录进语音条里。
 
+## 下载
+
+- **[⬇️ 下载最新版 APK（v1.0.0）](https://github.com/lwuhua/dfysfx/releases/download/v1.0.0/dfysfx-v1.0.0.apk)**
+- 其他版本：[Releases](https://github.com/lwuhua/dfysfx/releases)
+
 > **English**: WeChat SFX (dfysfx) — an Android app that plays a preset sound effect when you hold to talk in WeChat, so the sound is recorded into your voice message. Import your own sounds, floating overlay window, quick SFX picker, no root required.
 
 ## 关键词 / Keywords
