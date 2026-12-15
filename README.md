@@ -2,6 +2,14 @@
 
 一个 Android 小工具：在微信按住说话时，自动外放你选好的音效，把它录进语音条里。
 
+> **English**: WeChat SFX (dfysfx) — an Android app that plays a preset sound effect when you hold to talk in WeChat, so the sound is recorded into your voice message. Import your own sounds, floating overlay window, quick SFX picker, no root required.
+
+## 关键词 / Keywords
+
+**中文**：微信语音包、微信语音预设音效、微信按住说话音效、微信语音条音效、微信自定义语音、悬浮窗音效、快捷音效、音效导入、Android 音效播放器、大肥鱼语音包
+
+**English**: WeChat SFX, preset sound effects for WeChat voice, hold-to-talk sound effect, WeChat soundboard, Android floating window audio, custom voice pack, mp3 sfx, Kotlin Android app
+
 ## 功能
 
 - **音效列表**：导入本地音频（mp3 / wav 等），点一下设为当前音效
@@ -10,6 +18,8 @@
 - **预备 / 终止**：点悬浮窗切换；长按悬浮窗弹出快捷音效面板
 - **快捷音效**：在设置里挑选哪些音效出现在悬浮窗快捷面板中
 - **设置**：不透明度、显示音效名、悬浮窗大小、悬浮窗个性化
+- **超长音效名**自动横向滚动显示
+
 ## 安装
 
 - 下载 `app-debug.apk` 传到手机安装（需要允许「未知来源安装」）
@@ -42,5 +52,3 @@
 | 悬浮窗权限 | 显示悬浮窗 |
 | 前台服务 | 保持监听 |
 | 通知权限（Android 13+） | 前台服务通知 |
-
-

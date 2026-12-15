@@ -47,10 +47,31 @@ class FloatingService : Service() {
     private var state = State.IDLE
     private var lastPlayAt = 0L
 
+    private val prefsListener = android.content.SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
+        when (key) {
+            "show_sfx_name" -> applyShowName()
+            "overlay_alpha" -> {
+                rootView?.alpha = getSharedPreferences("settings", MODE_PRIVATE)
+                    .getInt("overlay_alpha", 40) / 100f
+            }
+        }
+    }
+
+    private fun applyShowName() {
+        tvSfx?.visibility =
+            if (getSharedPreferences("settings", MODE_PRIVATE).getBoolean("show_sfx_name", true)) {
+                View.VISIBLE
+            } else {
+                View.GONE
+            }
+    }
+
     override fun onCreate() {
         super.onCreate()
         getSharedPreferences("settings", MODE_PRIVATE)
             .edit().putBoolean("overlay_running", true).apply()
+        getSharedPreferences("settings", MODE_PRIVATE)
+            .registerOnSharedPreferenceChangeListener(prefsListener)
         repo = SfxRepository(this)
         windowManager = getSystemService(WINDOW_SERVICE) as WindowManager
         createChannel()
@@ -76,6 +97,8 @@ class FloatingService : Service() {
     override fun onDestroy() {
         getSharedPreferences("settings", MODE_PRIVATE)
             .edit().putBoolean("overlay_running", false).apply()
+        getSharedPreferences("settings", MODE_PRIVATE)
+            .unregisterOnSharedPreferenceChangeListener(prefsListener)
         detector?.stop()
         player?.release()
         rootView?.let { view ->
