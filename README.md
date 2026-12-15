@@ -6,9 +6,15 @@
 
 ## 关键词 / Keywords
 
-**中文**：微信语音包、微信语音预设音效、微信按住说话音效、微信语音条音效、微信自定义语音、悬浮窗音效、快捷音效、音效导入、Android 音效播放器、大肥鱼语音包
+**中文**：微信发送语音包、微信语音包、微信预设语音、微信按住说话播放音效、微信语音条音效、微信发送预设文件、微信自定义语音、微信恶搞语音、不用 root、无需 root、不需要 Shizuku、不需要无障碍、免 Shizuku、免 root、悬浮窗音效、快捷音效、音效导入、安卓音效播放器、大肥鱼语音包
 
-**English**: WeChat SFX, preset sound effects for WeChat voice, hold-to-talk sound effect, WeChat soundboard, Android floating window audio, custom voice pack, mp3 sfx, Kotlin Android app
+**English**: WeChat SFX, send preset sound effects on WeChat voice, WeChat voice pack, hold-to-talk sound effect, WeChat soundboard, no root, no Shizuku, no accessibility service, Android floating window audio, custom voice pack, mp3 sfx, Kotlin Android app
+
+## 谁需要它 / Who is this for
+
+- 想在微信语音里放**预设音效**、语音包的人
+- 想要一个**不用 root、也不用 Shizuku / 无障碍**的方案的人
+- 想自己**导入音效**、自由换音效的人（不依赖现成语音包）
 
 ## 功能
 
