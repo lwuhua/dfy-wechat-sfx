@@ -4,10 +4,10 @@
 
 ## 下载
 
-- **[⬇️ 下载最新版 APK（v1.0.0）](https://github.com/lwuhua/dfysfx/releases/download/v1.0.0/dfysfx-v1.0.0.apk)**
-- 其他版本：[Releases](https://github.com/lwuhua/dfysfx/releases)
+- **[⬇️ 下载最新版 APK（v1.0.0）](https://github.com/lwuhua/dfy-wechat-sfx/releases/download/v1.0.0/dfysfx-v1.0.0.apk)**
+- 其他版本：[Releases](https://github.com/lwuhua/dfy-wechat-sfx/releases)
 
-> **English**: WeChat SFX (dfysfx) — an Android app that plays a preset sound effect when you hold to talk in WeChat, so the sound is recorded into your voice message. Import your own sounds, floating overlay window, quick SFX picker, no root required.
+> **English**: WeChat SFX (dfy-wechat-sfx) — an Android app that plays a preset sound effect when you hold to talk in WeChat, so the sound is recorded into your voice message. Import your own sounds, floating overlay window, quick SFX picker, no root required.
 
 ## 关键词 / Keywords
 
